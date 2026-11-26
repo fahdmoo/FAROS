@@ -222,15 +222,15 @@ html[dir="ltr"] .sidebar.open{left:0}
 <button class="close-modal" onclick="closeModal('payModal')">✕</button>
 <h3 data-ar="💳 طرق الدفع" data-en="💳 Payment Methods">💳 طرق الدفع</h3>
 <p data-ar="اختار الطريقة المناسبة، وابعت صورة التحويل على واتساب للتأكيد." data-en="Choose the right method, and send the transfer screenshot on WhatsApp to confirm.">اختار الطريقة المناسبة، وابعت صورة التحويل على واتساب للتأكيد.</p>
-<div class="pay-item"><div><b>📱 فودافون كاش</b><span dir="ltr">01066895496</span></div><button class="copy-btn" onclick="copyNumber('01066895496')" data-ar="نسخ" data-en="Copy">نسخ</button></div>
-<div class="pay-item"><div><b>🏦 انستا باي InstaPay</b><span dir="ltr">01066895496</span></div><button class="copy-btn" onclick="copyNumber('01066895496')" data-ar="نسخ" data-en="Copy">نسخ</button></div>
+<div class="pay-item"><div><b>📱 فودافون كاش</b><span dir="ltr">01XXXXXXXXX</span></div><button class="copy-btn" onclick="copyNumber('01XXXXXXXXX')" data-ar="نسخ" data-en="Copy">نسخ</button></div>
+<div class="pay-item"><div><b>🏦 انستا باي InstaPay</b><span dir="ltr">01XXXXXXXXX</span></div><button class="copy-btn" onclick="copyNumber('01XXXXXXXXX')" data-ar="نسخ" data-en="Copy">نسخ</button></div>
 <div class="pay-item"><div><b data-ar="💳 تحويل بنكي / بطاقة" data-en="💳 Bank Transfer / Card">💳 تحويل بنكي / بطاقة</b><span style="font-weight:400;font-size:13px" data-ar="تواصل معنا على واتساب للحصول على بيانات الحساب" data-en="Contact us on WhatsApp for account details">تواصل معنا على واتساب للحصول على بيانات الحساب</span></div><button class="copy-btn" onclick="openWhatsApp()">واتساب</button></div>
 </div></div>
 <div class="modal" id="contactModal"><div class="modal-box">
 <button class="close-modal" onclick="closeModal('contactModal')">✕</button>
 <h3 data-ar="💬 تواصل معنا" data-en="💬 Contact Us">💬 تواصل معنا</h3>
 <p data-ar="خدمتك على مدار الساعة 24/7" data-en="Available 24/7">خدمتك على مدار الساعة 24/7</p>
-<div class="pay-item"><div><b>واتساب</b><span dir="ltr">01066895496</span></div><button class="copy-btn" onclick="copyNumber('01066895496')" data-ar="نسخ" data-en="Copy">نسخ</button></div>
+<div class="pay-item"><div><b>واتساب</b><span dir="ltr">01XXXXXXXXX</span></div><button class="copy-btn" onclick="copyNumber('01XXXXXXXXX')" data-ar="نسخ" data-en="Copy">نسخ</button></div>
 <br><button class="btn btn-dark" onclick="closeModal('contactModal');openModal('complaintModal')" data-ar="📝 ابعت شكوى / اقتراح" data-en="📝 Send Complaint / Suggestion">📝 ابعت شكوى / اقتراح</button>
 </div></div>
 <div class="modal" id="notifyModal"><div class="modal-box">
@@ -277,8 +277,8 @@ html[dir="ltr"] .sidebar.open{left:0}
 <div class="pay-method" onclick="selectPayMethod('انستا باي',this)"><div><b>🏦 انستا باي InstaPay</b><small data-ar="حول على الرقم ده" data-en="Transfer to this number">حول على الرقم ده</small></div><span>›</span></div>
 <div class="pay-method" onclick="selectPayMethod('تحويل بنكي',this)"><div><b data-ar="💳 تحويل بنكي / بطاقة" data-en="💳 Bank Transfer / Card">💳 تحويل بنكي / بطاقة</b><small data-ar="هنبعتلك بيانات الحساب على واتساب" data-en="We will send account details on WhatsApp">هنبعتلك بيانات الحساب على واتساب</small></div><span>›</span></div>
 <div id="payNumberBox" class="pay-number-box" style="display:none">
-<div><small style="color:#cbd5e1" data-ar="حول على:" data-en="Transfer to:">حول على:</small><br><b dir="ltr" id="payNumberText">01066895496</b></div>
-<button class="copy-btn" style="background:#22c55e" onclick="copyNumber('01066895496')" data-ar="📋 انسخ الرقم" data-en="📋 Copy Number">📋 انسخ الرقم</button>
+<div><small style="color:#cbd5e1" data-ar="حول على:" data-en="Transfer to:">حول على:</small><br><b dir="ltr" id="payNumberText">01XXXXXXXXX</b></div>
+<button class="copy-btn" style="background:#22c55e" onclick="copyNumber('01XXXXXXXXX')" data-ar="📋 انسخ الرقم" data-en="📋 Copy Number">📋 انسخ الرقم</button>
 </div>
 <div id="bankNote" style="display:none;background:#fffbeb;padding:10px;border-radius:10px;font-size:13px;color:#92400e;margin:10px 0" data-ar="هنتواصل معاك على واتساب ونبعتلك بيانات الحساب البنكي." data-en="We will contact you on WhatsApp with bank account details.">هنتواصل معاك على واتساب ونبعتلك بيانات الحساب البنكي.</div>
 <label data-ar="📸 صورة التحويل (إجباري)" data-en="📸 Transfer screenshot (required)">📸 صورة التحويل (إجباري)</label>
@@ -309,7 +309,8 @@ html[dir="ltr"] .sidebar.open{left:0}
 <div id="trackResult"></div>
 </div></div>
 <script>
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyh1flGfJv297T6PTt1m-KsMEWr6WmAuzRzoY4qql_6511xgDYPRK0hlFTXZqCRukRS/exec";
+// ===== مكان لينك العميل - غيره هنا بس =====
+const SCRIPT_URL = "حط_لينك_العميل_هنا";
 let lang='ar';
 let currentOrderId='';
 let payMode='later';
@@ -346,7 +347,6 @@ function updateServiceInfo(){
 }
 function toggleMenu(open){ document.getElementById('sidebar').classList.toggle('open',open); document.getElementById('overlay').classList.toggle('show',open); }
 function goToServices(){ toggleMenu(false); document.getElementById('services').scrollIntoView({behavior:'smooth'}); }
-// ✅ FIX 1: امسح نتيجة التتبع القديمة لما تفتح التتبع
 function openModal(id){
   toggleMenu(false);
   document.getElementById(id).classList.add('show');
@@ -370,7 +370,7 @@ function copyNumber(num){
   if(navigator.clipboard){ navigator.clipboard.writeText(num).then(()=>alert(lang==='en' ? 'Copied ✅: '+num : 'اتنسخ ✅: '+num)); }
   else { var t=document.createElement('input'); t.value=num; document.body.appendChild(t); t.select(); document.execCommand('copy'); document.body.removeChild(t); alert('اتنسخ ✅: '+num); }
 }
-function openWhatsApp(){ window.open('https://wa.me/201066895496?text='+encodeURIComponent(lang==='en' ? 'I want bank account details for transfer' : 'عايز بيانات الحساب البنكي للتحويل'),'_blank'); }
+function openWhatsApp(){ window.open('https://wa.me/201XXXXXXXXX?text='+encodeURIComponent(lang==='en' ? 'I want bank account details for transfer' : 'عايز بيانات الحساب البنكي للتحويل'),'_blank'); }
 function selectPayMode(mode){
   payMode=mode;
   document.getElementById('btnPayNow').className = mode==='now' ? 'active' : '';
@@ -422,7 +422,6 @@ async function sendOrder(){
   document.getElementById('successPayNote').innerText = payMode==='now' ? (lang==='en' ? 'Your payment is pending confirmation - We will reply within 12 hours ✅' : 'دفعك في انتظار التأكيد - هنرد عليك خلال 12 ساعة ✅') : (lang==='en' ? 'We will reply within 12 hours' : 'هنرد عليك خلال 12 ساعة');
   document.getElementById('tOrderId').value=currentOrderId;
   document.getElementById('tPhone').value=phone;
-  // ✅ FIX 1 تكملة: امسح النتيجة القديمة بعد الطلب الجديد
   document.getElementById('trackResult').innerHTML='';
   openModal('successModal');
 }
@@ -462,7 +461,6 @@ async function trackOrder(){
     var res=await fetch(`${SCRIPT_URL}?orderId=${encodeURIComponent(orderId)}&phone=${encodeURIComponent(phone)}`);
     var data=await res.json();
     if(data.status==='not found'){ box.innerHTML= lang==='en' ? '<p style="color:red">❌ No order with this number</p>' : '<p style="color:red">❌ مفيش طلب بالرقم ده، اتأكد من الرقم والموبايل</p>'; return; }
-    // ✅ FIX 2 + FIX 3: trim + مقارنة بالظبط === بدل includes
     var s=String(data.status || 'تم الاستلام').trim();
     var step2=(s==='قيد التنفيذ' || s==='تم التسليم')?'#dcfce7':'#f1f5f9';
     var step3=(s==='تم التسليم')?'#dcfce7':'#f1f5f9';
